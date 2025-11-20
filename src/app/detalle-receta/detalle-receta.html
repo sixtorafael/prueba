@@ -1,0 +1,9 @@
+<div *ngIf="receta" class="tarjeta-detalle">
+  <h2>{{ receta.nombre }}</h2>
+  <p><strong>Ingredientes:</strong> {{ receta.ingredientes }}</p>
+  <p><strong>Fecha:</strong> {{ receta.fecha | date }}</p>
+  <p *ngIf="receta.preparacion"><strong>Preparación:</strong> {{ receta.preparacion }}</p>
+  <p><strong>Favorita:</strong> {{ receta.favorita ? '⭐ Sí' : 'No' }}</p>
+</div>
+
+<p *ngIf="!receta">⚠️ Receta no encontrada.</p>

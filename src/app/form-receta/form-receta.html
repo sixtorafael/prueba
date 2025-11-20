@@ -1,0 +1,14 @@
+<div class="form-receta">
+  <h2>Agregar Receta</h2>
+
+  <input type="text" placeholder="Nombre de la receta" [(ngModel)]="nombre">
+  <textarea placeholder="Ingredientes" rows="3" [(ngModel)]="ingredientes"></textarea>
+  <input type="date" [(ngModel)]="fecha">
+  <textarea placeholder="Preparación (opcional)" rows="4" [(ngModel)]="preparacion"></textarea>
+
+  <button (click)="guardarReceta()">Agregar Receta</button>
+
+  <p *ngIf="mostrarAdvertencia" class="advertencia">
+    ⚠️ Debes llenar todos los campos obligatorios
+  </p>
+</div>

@@ -1,0 +1,14 @@
+
+
+<div *ngFor="let receta of recetas" class="tarjeta">
+  <h4>{{ receta.nombre }} <span *ngIf="receta.favorita">⭐</span></h4>
+  <p><strong>Ingredientes:</strong> {{ receta.ingredientes }}</p>
+  <p><strong>Fecha:</strong> {{ receta.fecha | date:'shortDate' }}</p>
+
+  <button (click)="toggleFavorita(receta.id)">
+    {{ receta.favorita ? 'Desmarcar favorita' : '⭐ Marcar favorita' }}
+  </button>
+  <button (click)="verDetalle(receta.id)">Ver detalle</button>
+  <button (click)="editar(receta.id)">Editar</button>
+  <button (click)="eliminar(receta.id)">Eliminar</button>
+</div>

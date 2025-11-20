@@ -1,0 +1,40 @@
+/* Contenedor de detalle */
+.tarjeta-detalle {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 12px;
+  background-color: #f8f9fa;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Título de la receta */
+.tarjeta-detalle h2 {
+  margin: 0;
+  color: #343a40;
+  text-align: center;
+}
+
+/* Información de receta */
+.tarjeta-detalle p {
+  margin: 4px 0;
+  font-size: 15px;
+  color: #495057;
+}
+
+/* Favorita destacada */
+.tarjeta-detalle strong {
+  color: #212529;
+}
+
+/* Mensaje de receta no encontrada */
+p {
+  text-align: center;
+  color: #dc3545;
+  font-weight: bold;
+  font-size: 16px;
+}

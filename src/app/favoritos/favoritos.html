@@ -1,0 +1,10 @@
+<h2>⭐ Recetas Favoritas</h2>
+
+<div *ngFor="let receta of recetas" class="tarjeta">
+  <h4>{{ receta.nombre }} ⭐</h4>
+  <p><strong>Ingredientes:</strong> {{ receta.ingredientes }}</p>
+  <p><strong>Fecha:</strong> {{ receta.fecha | date }}</p>
+  <p *ngIf="receta.preparacion"><strong>Preparación:</strong> {{ receta.preparacion }}</p>
+</div>
+
+<p *ngIf="recetas.length === 0">No tienes recetas favoritas.</p>

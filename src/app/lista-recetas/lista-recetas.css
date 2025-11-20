@@ -1,0 +1,77 @@
+/* Contenedor de la lista */
+.tarjeta {
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  padding: 15px 20px;
+  margin: 15px auto;
+  max-width: 600px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Título de la receta */
+.tarjeta h4 {
+  margin: 0;
+  color: #343a40;
+}
+
+/* Párrafos de información */
+.tarjeta p {
+  margin: 4px 0;
+  color: #495057;
+  font-size: 14px;
+}
+
+/* Botones dentro de la tarjeta */
+.tarjeta button {
+  padding: 6px 12px;
+  margin-right: 8px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s background-color;
+}
+
+/* Botón favorita */
+.tarjeta button:nth-child(1) {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.tarjeta button:nth-child(1):hover {
+  background-color: #e0a800;
+}
+
+/* Botón detalle */
+.tarjeta button:nth-child(2) {
+  background-color: #0d6efd;
+  color: white;
+}
+
+.tarjeta button:nth-child(2):hover {
+  background-color: #0b5ed7;
+}
+
+/* Botón eliminar */
+.tarjeta button:nth-child(3) {
+  background-color: #dc3545;
+  color: white;
+}
+
+.tarjeta button:nth-child(3):hover {
+  background-color: #bb2d3b;
+}
+
+/* Icono de estrella (favorita) */
+.estrella {
+  font-size: 18px;
+  cursor: pointer;
+  margin-left: 5px;
+}
+.estrella.favorita {
+  color: #ffc107;
+}
